@@ -5,21 +5,21 @@
 class Avc < Formula
   desc "Agentic Version Control — lightweight, agent-safe project snapshots"
   homepage "https://github.com/trevarix/agentic-vc"
-  version "0.4.0"
+  version "0.5.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/trevarix/agentic-vc/releases/download/v0.4.0/avc_0.4.0_darwin_amd64.tar.gz"
-      sha256 "c60b7d72ca2757084229a9dd793b39ac28ad51bb0727a60597b273ce7bdaca3a"
+      url "https://github.com/trevarix/agentic-vc/releases/download/v0.5.0/avc_0.5.0_darwin_amd64.tar.gz"
+      sha256 "10f379d2736b0a5a55cb354a89cd1af79c2b849e8c080cac3798f1bc1b6afebb"
 
       define_method(:install) do
         bin.install "avc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/trevarix/agentic-vc/releases/download/v0.4.0/avc_0.4.0_darwin_arm64.tar.gz"
-      sha256 "5970fe0a60b33f5bfa8a54fa512b14c06106e7585429c832768e53a29d52abf4"
+      url "https://github.com/trevarix/agentic-vc/releases/download/v0.5.0/avc_0.5.0_darwin_arm64.tar.gz"
+      sha256 "45d5e2dfb0cff58b1974f5a19ac488719f65f35d5b732e0792b381c7e5c64343"
 
       define_method(:install) do
         bin.install "avc"
@@ -29,15 +29,15 @@ class Avc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trevarix/agentic-vc/releases/download/v0.4.0/avc_0.4.0_linux_amd64.tar.gz"
-      sha256 "281f286ba0c6bf28cd12d8ac0b7413727a5f195e240a2fc52649ed6a852eb688"
+      url "https://github.com/trevarix/agentic-vc/releases/download/v0.5.0/avc_0.5.0_linux_amd64.tar.gz"
+      sha256 "fb146f15b500968aacfe06b03581d4aa4997d57d69b76baddfb153ff40434765"
       define_method(:install) do
         bin.install "avc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trevarix/agentic-vc/releases/download/v0.4.0/avc_0.4.0_linux_arm64.tar.gz"
-      sha256 "4a8bc3a9adee222fe14a40a779cb338de83f1c8f7c6291ea963c11aa82a958ac"
+      url "https://github.com/trevarix/agentic-vc/releases/download/v0.5.0/avc_0.5.0_linux_arm64.tar.gz"
+      sha256 "fb13a03bae3c4992b6bea249591bb5ed2637b4a8032d7c24936705b451d4c2b4"
       define_method(:install) do
         bin.install "avc"
       end
